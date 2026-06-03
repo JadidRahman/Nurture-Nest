@@ -1,0 +1,14 @@
+RewriteEngine On
+RewriteBase /NN/
+
+# ---- Explicit slugs you want ----
+RewriteRule ^eip/?$ eip.php [L,QSA]
+RewriteRule ^eiplist/?$ eip-list.php [L,QSA]
+RewriteRule ^dashboard/?$ eip-dashboard.php [L,QSA]
+RewriteRule ^login/?$ login.php [L,QSA]
+RewriteRule ^logout/?$ logout.php [L,QSA]
+
+# ---- Generic hide .php for same-name pages ----
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+?)/?$ $1.php [L,QSA]

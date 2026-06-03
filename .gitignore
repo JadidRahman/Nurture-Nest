@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Uploads / generated / heavy files
+uploads/
+assets/uploads/
+*.zip
+*.rar
+*.7z
+*.psd
+*.mp4
+*.mov
+*.avi
+*.sql
+*.log
+
+# Secrets
+.env
+config.php
+config/config.php
+config/mail.php
+
+# System/editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
